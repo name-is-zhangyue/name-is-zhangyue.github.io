@@ -180,3 +180,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
   .topbar, .lang { display: none; }
   section { padding-top: 20px; }
 }
+
+
+.links .email {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 7px 14px; font-size: 14.5px;
+  border-radius: 999px; background: var(--accent); color: #fff;
+  user-select: all;
+}
+.links .email svg { width: 16px; height: 16px; flex-shrink: 0; }
